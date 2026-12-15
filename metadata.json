@@ -1,0 +1,6 @@
+{
+  "name": "SuaraStudio ID",
+  "description": "Studio Text-to-Speech bahasa Indonesia profesional dengan persona penyiar radio, presenter berita TV, host podcast, logat Jakarta gaul, kontrol nada & kecepatan, visualizer studio, dan ekspor audio WAV offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
